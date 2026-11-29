@@ -547,6 +547,12 @@
       "topic": "計算最佳化大型語言模型的可證明泛化優勢",
       "arxiv_id": "2504.15208",
       "title": "Compute-Optimal LLMs Provably Generalize Better With Scale"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "CLARIFY:利用對比式偏好強化學習解開模糊查詢",
+      "arxiv_id": "2506.00388",
+      "title": "CLARIFY: Contrastive Preference Reinforcement Learning for Untangling Ambiguous Queries"
     }
   ]
 }

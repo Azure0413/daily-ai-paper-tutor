@@ -553,6 +553,12 @@
       "topic": "CLARIFY:利用對比式偏好強化學習解開模糊查詢",
       "arxiv_id": "2506.00388",
       "title": "CLARIFY: Contrastive Preference Reinforcement Learning for Untangling Ambiguous Queries"
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "稀疏連接基礎模型的縮放律教學",
+      "arxiv_id": "2309.08520",
+      "title": "Scaling Laws for Sparsely-Connected Foundation Models"
     }
   ]
 }

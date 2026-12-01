@@ -559,6 +559,12 @@
       "topic": "稀疏連接基礎模型的縮放律教學",
       "arxiv_id": "2309.08520",
       "title": "Scaling Laws for Sparsely-Connected Foundation Models"
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "神經網路框架下的廣義因果敏感度分析",
+      "arxiv_id": "2311.16026",
+      "title": "A Neural Framework for Generalized Causal Sensitivity Analysis"
     }
   ]
 }

@@ -565,6 +565,12 @@
       "topic": "神經網路框架下的廣義因果敏感度分析",
       "arxiv_id": "2311.16026",
       "title": "A Neural Framework for Generalized Causal Sensitivity Analysis"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Transformer 在上下文中學習非線性特徵的理論分析",
+      "arxiv_id": "2402.01258",
+      "title": "Transformers Learn Nonlinear Features In Context: Nonconvex Mean-field Dynamics on the Attention Landscape"
     }
   ]
 }

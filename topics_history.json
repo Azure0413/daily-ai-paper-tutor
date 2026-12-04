@@ -571,6 +571,12 @@
       "topic": "Transformer 在上下文中學習非線性特徵的理論分析",
       "arxiv_id": "2402.01258",
       "title": "Transformers Learn Nonlinear Features In Context: Nonconvex Mean-field Dynamics on the Attention Landscape"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Cosine Router 在混合專家模型中的統計優勢與擾動技巧",
+      "arxiv_id": "2405.14131",
+      "title": "Statistical Advantages of Perturbing Cosine Router in Mixture of Experts"
     }
   ]
 }

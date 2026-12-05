@@ -577,6 +577,12 @@
       "topic": "Cosine Router 在混合專家模型中的統計優勢與擾動技巧",
       "arxiv_id": "2405.14131",
       "title": "Statistical Advantages of Perturbing Cosine Router in Mixture of Experts"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Mixture-of-Experts Transformer 的泛化與縮放律",
+      "arxiv_id": "2604.09175",
+      "title": "Generalization and Scaling Laws for Mixture-of-Experts Transformers"
     }
   ]
 }

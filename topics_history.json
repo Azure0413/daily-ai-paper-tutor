@@ -583,6 +583,12 @@
       "topic": "Mixture-of-Experts Transformer 的泛化與縮放律",
       "arxiv_id": "2604.09175",
       "title": "Generalization and Scaling Laws for Mixture-of-Experts Transformers"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Diffusion Bridge Implicit Models 教學",
+      "arxiv_id": "2405.15885",
+      "title": "Diffusion Bridge Implicit Models"
     }
   ]
 }

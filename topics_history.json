@@ -589,6 +589,12 @@
       "topic": "Diffusion Bridge Implicit Models 教學",
       "arxiv_id": "2405.15885",
       "title": "Diffusion Bridge Implicit Models"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "包纖維統計在流形上的尖銳濃度界",
+      "arxiv_id": "2607.10592",
+      "title": "Sharp Concentration Bounds for Bundle-Valued Statistics on Manifolds"
     }
   ]
 }

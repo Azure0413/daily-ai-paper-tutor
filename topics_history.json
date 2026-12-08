@@ -595,6 +595,12 @@
       "topic": "包纖維統計在流形上的尖銳濃度界",
       "arxiv_id": "2607.10592",
       "title": "Sharp Concentration Bounds for Bundle-Valued Statistics on Manifolds"
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "一次性幅度剪枝與計算自適應提前退出的理論保證",
+      "arxiv_id": "2609.12337",
+      "title": "Theoretical Guarantees for One-Shot Magnitude Pruning and Compute-Adaptive Early Exit"
     }
   ]
 }

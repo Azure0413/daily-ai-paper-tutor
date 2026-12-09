@@ -601,6 +601,12 @@
       "topic": "一次性幅度剪枝與計算自適應提前退出的理論保證",
       "arxiv_id": "2609.12337",
       "title": "Theoretical Guarantees for One-Shot Magnitude Pruning and Compute-Adaptive Early Exit"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Score-of-Mixture 訓練與蒸餾的直觀與數學基礎",
+      "arxiv_id": "2502.09609",
+      "title": "Score-of-Mixture Training: Training One-Step Generative Models Made Simple via Score Estimation of Mixture Distributions"
     }
   ]
 }

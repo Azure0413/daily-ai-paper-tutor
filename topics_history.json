@@ -607,6 +607,12 @@
       "topic": "Score-of-Mixture 訓練與蒸餾的直觀與數學基礎",
       "arxiv_id": "2502.09609",
       "title": "Score-of-Mixture Training: Training One-Step Generative Models Made Simple via Score Estimation of Mixture Distributions"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Rectified Flow 的收斂與直線性分析",
+      "arxiv_id": "2410.14949",
+      "title": "On the Convergence and Straightness of Rectified Flow"
     }
   ]
 }

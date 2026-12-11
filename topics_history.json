@@ -613,6 +613,12 @@
       "topic": "Rectified Flow 的收斂與直線性分析",
       "arxiv_id": "2410.14949",
       "title": "On the Convergence and Straightness of Rectified Flow"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "點雲場景生成的類別分割向量量化 VAE 與潛在流匹配",
+      "arxiv_id": "2601.12391",
+      "title": "Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation"
     }
   ]
 }

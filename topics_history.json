@@ -625,6 +625,12 @@
       "topic": "環境限制下的學習動力學 ── 以測量誘導的纖維叢結構為例",
       "arxiv_id": "2505.19521",
       "title": "Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "探索 Masked Diffusion 語言模型的隱式正則化與 k-Parity 問題的關聯",
+      "arxiv_id": "2601.22450",
+      "title": "Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from $k$-Parity"
     }
   ]
 }

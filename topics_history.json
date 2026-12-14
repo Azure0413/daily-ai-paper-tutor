@@ -631,6 +631,12 @@
       "topic": "探索 Masked Diffusion 語言模型的隱式正則化與 k-Parity 問題的關聯",
       "arxiv_id": "2601.22450",
       "title": "Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from $k$-Parity"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "逐步提升低秩適配器的訓練策略 – CoTo 教學",
+      "arxiv_id": "2506.05713",
+      "title": "Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation"
     }
   ]
 }

@@ -637,6 +637,12 @@
       "topic": "逐步提升低秩適配器的訓練策略 – CoTo 教學",
       "arxiv_id": "2506.05713",
       "title": "Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "在有限對稱群上學習離散擴散模型",
+      "arxiv_id": "2410.02942",
+      "title": "SymmetricDiffusers: Learning Discrete Diffusion on Finite Symmetric Groups"
     }
   ]
 }

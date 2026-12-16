@@ -643,6 +643,12 @@
       "topic": "在有限對稱群上學習離散擴散模型",
       "arxiv_id": "2410.02942",
       "title": "SymmetricDiffusers: Learning Discrete Diffusion on Finite Symmetric Groups"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "以 Stein 身份為基礎的局部曲率平滑化 (LCSS) 在分數匹配中的應用",
+      "arxiv_id": "2412.03962",
+      "title": "Local Curvature Smoothing with Stein's Identity for Efficient Score Matching"
     }
   ]
 }

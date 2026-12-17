@@ -649,6 +649,12 @@
       "topic": "以 Stein 身份為基礎的局部曲率平滑化 (LCSS) 在分數匹配中的應用",
       "arxiv_id": "2412.03962",
       "title": "Local Curvature Smoothing with Stein's Identity for Efficient Score Matching"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "自我精煉擴散抽樣器 (SRDS) 之平行化原理與實作教學",
+      "arxiv_id": "2412.08292",
+      "title": "Self-Refining Diffusion Samplers: Enabling Parallelization via Parareal Iterations"
     }
   ]
 }

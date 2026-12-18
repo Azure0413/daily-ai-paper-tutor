@@ -655,6 +655,12 @@
       "topic": "自我精煉擴散抽樣器 (SRDS) 之平行化原理與實作教學",
       "arxiv_id": "2412.08292",
       "title": "Self-Refining Diffusion Samplers: Enabling Parallelization via Parareal Iterations"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Poisson Midpoint Method 在 Langevin 動力學與擴散模型中的應用",
+      "arxiv_id": "2405.17068",
+      "title": "The Poisson Midpoint Method for Langevin Dynamics: Provably Efficient Discretization for Diffusion Models"
     }
   ]
 }

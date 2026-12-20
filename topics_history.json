@@ -667,6 +667,12 @@
       "topic": "StyleSinger 零樣本歌聲風格轉換教學",
       "arxiv_id": "2312.10741",
       "title": "StyleSinger: Style Transfer for Out-of-Domain Singing Voice Synthesis"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "核心半隱式變分推論 (Kernel Semi-Implicit Variational Inference)",
+      "arxiv_id": "2405.18997",
+      "title": "Kernel Semi-Implicit Variational Inference"
     }
   ]
 }

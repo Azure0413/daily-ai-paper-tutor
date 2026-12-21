@@ -673,6 +673,12 @@
       "topic": "核心半隱式變分推論 (Kernel Semi-Implicit Variational Inference)",
       "arxiv_id": "2405.18997",
       "title": "Kernel Semi-Implicit Variational Inference"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "透過變異度的泛化 ─ 噪聲如何塑造擴散模型的歸納偏差",
+      "arxiv_id": "2504.12532",
+      "title": "Generalization through variance: how noise shapes inductive biases in diffusion models"
     }
   ]
 }

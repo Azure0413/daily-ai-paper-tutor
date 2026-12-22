@@ -679,6 +679,12 @@
       "topic": "透過變異度的泛化 ─ 噪聲如何塑造擴散模型的歸納偏差",
       "arxiv_id": "2504.12532",
       "title": "Generalization through variance: how noise shapes inductive biases in diffusion models"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Softmax-污染混合專家模型之極小極大參數估計",
+      "arxiv_id": "2505.18455",
+      "title": "On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts"
     }
   ]
 }

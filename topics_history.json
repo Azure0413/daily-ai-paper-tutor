@@ -685,6 +685,12 @@
       "topic": "Softmax-污染混合專家模型之極小極大參數估計",
       "arxiv_id": "2505.18455",
       "title": "On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "雙層最小平方法的泛化分析與過參數化神經網路",
+      "arxiv_id": "2611.10803",
+      "title": "On Generalization in Bilevel Least Squares with Overparameterized Neural Networks"
     }
   ]
 }

@@ -691,6 +691,12 @@
       "topic": "雙層最小平方法的泛化分析與過參數化神經網路",
       "arxiv_id": "2611.10803",
       "title": "On Generalization in Bilevel Least Squares with Overparameterized Neural Networks"
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "DiLaDiff 之潛在增強擴散語言模型教學",
+      "arxiv_id": "2605.23605",
+      "title": "DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling"
     }
   ]
 }

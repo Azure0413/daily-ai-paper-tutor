@@ -703,6 +703,12 @@
       "topic": "正規化常數估計的複雜度分析——從 Jarzynski 等式到退火重要抽樣",
       "arxiv_id": "2502.04575",
       "title": "Complexity Analysis of Normalizing Constant Estimation: from Jarzynski Equality to Annealed Importance Sampling and beyond"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "前綴優化強化學習提升大型語言模型推理能力",
+      "arxiv_id": "2512.15274",
+      "title": "Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning"
     }
   ]
 }
